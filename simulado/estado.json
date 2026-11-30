@@ -1,10 +1,10 @@
 {
  "versao": 2,
  "inicio": "2026-11-25",
- "ultimo_pregao": "2026-11-27",
+ "ultimo_pregao": "2026-11-30",
  "regras": "V3 (backtest/ROBO_REGRAS.md)",
  "carteira": {
-  "caixa": 1093.573782781167,
+  "caixa": 1094.0458763960462,
   "qtd": {
    "BPAC11": 4,
    "ITUB4": 6,
@@ -59,7 +59,7 @@
   "ganho_fii_mes": 0.0
  },
  "parada": {
-  "caixa": 1093.573782781167,
+  "caixa": 1094.0458763960462,
   "qtd": {
    "BPAC11": 4,
    "ITUB4": 6,
@@ -121,7 +121,7 @@
   "BOVA11": 164.00999450683594,
   "XFIX11": 12.529999732971191
  },
- "indice_cdi": 1.0008636152507802,
+ "indice_cdi": 1.0012956860717568,
  "ultima_taxa_cdi": 0.050788,
  "reforcos": {
   "BPAC11": 0,
@@ -141,20 +141,22 @@
   "BTLG11": 0,
   "KNRI11": 0,
   "VISC11": 0,
-  "MCCI11": 0
+  "MCCI11": 0,
+  "EMBJ3": 0,
+  "GGBR4": 0
  },
  "reforcos_mes": 0,
  "fora": {},
  "topo": {
-  "BPAC11": 60.27000045776367,
-  "ITUB4": 42.72999954223633,
-  "EMBJ3": 101.93000030517578,
-  "PRIO3": 61.93000030517578,
-  "SBSP3": 29.950000762939453,
-  "WEGE3": 49.869998931884766,
+  "BPAC11": 61.150001525878906,
+  "ITUB4": 43.81999969482422,
+  "EMBJ3": 107.0199966430664,
+  "PRIO3": 63.04999923706055,
+  "SBSP3": 30.18000030517578,
+  "WEGE3": 50.43000030517578,
   "CURY3": 29.540000915527344,
-  "GGBR4": 25.889999389648438,
-  "AXIA3": 50.66999816894531,
+  "GGBR4": 26.290000915527344,
+  "AXIA3": 50.970001220703125,
   "FLRY3": 24.299999237060547
  },
  "alertado": {
@@ -170,34 +172,34 @@
   "FLRY3": false
  },
  "operacoes": 4,
- "pico": 6186.513777593179,
+ "pico": 6236.205881965504,
  "px_refs": {
-  "BOVA11": 174.00999450683594,
-  "XFIX11": 12.90999984741211
+  "BOVA11": 175.97000122070312,
+  "XFIX11": 13.029999732971191
  },
  "precos": {
-  "BPAC11": 60.27,
-  "ITUB4": 42.73,
-  "EMBJ3": 101.93,
-  "PRIO3": 61.93,
-  "SBSP3": 29.95,
-  "WEGE3": 49.87,
-  "CURY3": 29.54,
-  "GGBR4": 25.89,
-  "AXIA3": 50.67,
-  "FLRY3": 24.3,
-  "PETR4": 42.14,
-  "TAEE11": 41.29,
+  "BPAC11": 61.15,
+  "ITUB4": 43.82,
+  "EMBJ3": 107.02,
+  "PRIO3": 63.05,
+  "SBSP3": 30.18,
+  "WEGE3": 50.43,
+  "CURY3": 28.86,
+  "GGBR4": 26.29,
+  "AXIA3": 50.97,
+  "FLRY3": 24.08,
+  "PETR4": 41.83,
+  "TAEE11": 41.53,
   "CPLE3": 16.22,
-  "CXSE3": 20.52,
-  "VIVT3": 35.0,
-  "KNCR11": 103.9,
-  "BTLG11": 97.8,
-  "KNRI11": 151.72,
-  "VISC11": 102.86,
-  "MCCI11": 90.6,
-  "BOVA11": 174.01,
-  "XFIX11": 12.91
+  "CXSE3": 20.58,
+  "VIVT3": 35.39,
+  "KNCR11": 104.61,
+  "BTLG11": 98.0,
+  "KNRI11": 154.0,
+  "VISC11": 105.66,
+  "MCCI11": 91.6,
+  "BOVA11": 175.97,
+  "XFIX11": 13.03
  },
  "suspeito_dias": {
   "BOVA11": 0,
@@ -224,26 +226,26 @@
   "XFIX11": 0
  },
  "variacao_dia": {
-  "BPAC11": 0.0208,
-  "ITUB4": 0.004,
-  "EMBJ3": -0.0388,
-  "PRIO3": -0.0083,
-  "SBSP3": -0.0132,
-  "WEGE3": -0.029,
-  "CURY3": 0.0394,
-  "GGBR4": -0.023,
-  "AXIA3": 0.039,
-  "FLRY3": 0.0,
-  "PETR4": -0.0243,
-  "TAEE11": -0.0041,
+  "BPAC11": 0.0146,
+  "ITUB4": 0.0255,
+  "EMBJ3": 0.0499,
+  "PRIO3": 0.0181,
+  "SBSP3": 0.0077,
+  "WEGE3": 0.0112,
+  "CURY3": -0.023,
+  "GGBR4": 0.0155,
+  "AXIA3": 0.0059,
+  "FLRY3": -0.0091,
+  "PETR4": -0.0074,
+  "TAEE11": 0.0058,
   "CPLE3": 0.0081,
-  "CXSE3": -0.0261,
-  "VIVT3": -0.0291,
-  "KNCR11": 0.0014,
-  "BTLG11": 0.0135,
-  "KNRI11": 0.0115,
-  "VISC11": 0.0552,
-  "MCCI11": 0.002
+  "CXSE3": 0.0029,
+  "VIVT3": 0.0111,
+  "KNCR11": 0.0068,
+  "BTLG11": 0.002,
+  "KNRI11": 0.015,
+  "VISC11": 0.0272,
+  "MCCI11": 0.011
  },
  "grupos": {
   "valorizacao": [
@@ -275,18 +277,18 @@
  },
  "capital": 6000.0,
  "reserva": 1000.0,
- "ultima_execucao": "2026-11-27T19:20-03:00",
+ "ultima_execucao": "2026-11-30T19:18-03:00",
  "mm200": {
-  "BPAC11": 58.0952,
-  "ITUB4": 42.6859,
-  "EMBJ3": 87.8571,
-  "PRIO3": 61.7131,
-  "SBSP3": 28.9896,
-  "WEGE3": 47.855,
-  "CURY3": 32.1951,
-  "GGBR4": 23.1324,
-  "AXIA3": 55.2066,
-  "FLRY3": 18.3138
+  "BPAC11": 58.0999,
+  "ITUB4": 42.6634,
+  "EMBJ3": 87.9221,
+  "PRIO3": 61.7731,
+  "SBSP3": 28.9925,
+  "WEGE3": 47.8385,
+  "CURY3": 32.1487,
+  "GGBR4": 23.1526,
+  "AXIA3": 55.1683,
+  "FLRY3": 18.3495
  },
  "limites": {
   "obs_queda": 0.35,
@@ -303,36 +305,35 @@
   "vendas_mes_limite": 19000.0
  },
  "fechamento": {
-  "data": "2026-11-27",
+  "data": "2026-11-30",
   "coletor": {
-   "ok": 20,
+   "ok": 19,
    "total": 20,
-   "velhos": [],
+   "velhos": [
+    "CPLE3"
+   ],
    "suspeitos": [],
    "volateis": []
   },
-  "cdi_ok": true,
-  "propostas": 4,
-  "aprovadas": 4,
+  "cdi_ok": false,
+  "propostas": 0,
+  "aprovadas": 0,
   "vetos": [],
-  "operacoes": 4,
+  "operacoes": 0,
   "proventos": 0,
   "alertas": [
-   "ℹ️ PETR4: proventos de 12 meses 38% abaixo da média dos 3 anos anteriores. Em observação: saio se continuar assim por 40 pregões."
+   "⏸️ CPLE3: sem negócio hoje (última cotação de 27/11). Não opero nele hoje."
   ],
   "telegram": "enviado",
   "registro": [
-   "coletor: 20 de 20 ativos com cotação de hoje",
-   "executor: compra 1 KNRI11 a R$ 151,72",
-   "executor: compra 1 MCCI11 a R$ 90,60",
-   "executor: compra 1 BTLG11 a R$ 97,80",
-   "executor: compra 1 EMBJ3 a R$ 101,93",
-   "estratégia: 20 ativos checados, 4 ordens propostas",
-   "porteiro: 4 aprovadas, 0 vetadas",
-   "diário: patrimônio R$ 6.186,51 · caixa R$ 1.093,57 · 4 operações · 0 proventos"
+   "coletor: 19 de 20 ativos com cotação de hoje · velhos: CPLE3",
+   "coletor: Banco Central fora do ar, CDI do dia estimado pela última taxa",
+   "estratégia: 20 ativos checados, 0 ordens propostas",
+   "porteiro: 0 aprovadas, 0 vetadas",
+   "diário: patrimônio R$ 6.236,21 · caixa R$ 1.094,05 · 0 operações · 0 proventos"
   ]
  },
- "semana_atual": "2026-S48",
+ "semana_atual": "2026-S49",
  "corte_dias": {
   "BPAC11": 0,
   "ITUB4": 0,
@@ -344,7 +345,7 @@
   "GGBR4": 0,
   "AXIA3": 0,
   "FLRY3": 0,
-  "PETR4": 1,
+  "PETR4": 2,
   "TAEE11": 0,
   "CPLE3": 0,
   "CXSE3": 0,
@@ -361,10 +362,10 @@
   "CPLE3": 3.6205,
   "CXSE3": 0.2368,
   "VIVT3": 0.6553,
-  "KNCR11": 0.0417,
+  "KNCR11": 0.0714,
   "BTLG11": 0.0502,
-  "KNRI11": 0.1098,
-  "VISC11": -0.0066,
+  "KNRI11": 0.1385,
+  "VISC11": 0.0189,
   "MCCI11": 0.1128
  },
  "obs": {
