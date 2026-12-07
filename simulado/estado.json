@@ -1,10 +1,10 @@
 {
  "versao": 2,
  "inicio": "2026-11-25",
- "ultimo_pregao": "2026-12-04",
+ "ultimo_pregao": "2026-12-07",
  "regras": "V3 (backtest/ROBO_REGRAS.md)",
  "carteira": {
-  "caixa": 1104.2692433872458,
+  "caixa": 1104.7459542110776,
   "qtd": {
    "BPAC11": 4,
    "ITUB4": 6,
@@ -59,7 +59,7 @@
   "ganho_fii_mes": 0.0
  },
  "parada": {
-  "caixa": 1104.2692433872458,
+  "caixa": 1104.7459542110776,
   "qtd": {
    "BPAC11": 4,
    "ITUB4": 6,
@@ -121,7 +121,7 @@
   "BOVA11": 164.00999450683594,
   "XFIX11": 12.529999732971191
  },
- "indice_cdi": 1.0030258354021506,
+ "indice_cdi": 1.003458839649242,
  "ultima_taxa_cdi": 0.050788,
  "reforcos": {
   "BPAC11": 0,
@@ -174,32 +174,32 @@
  "operacoes": 4,
  "pico": 6236.205881965504,
  "px_refs": {
-  "BOVA11": 167.5500030517578,
-  "XFIX11": 12.670000076293945
+  "BOVA11": 166.36000061035156,
+  "XFIX11": 12.680000305175781
  },
  "precos": {
-  "BPAC11": 56.95,
-  "ITUB4": 40.81,
-  "EMBJ3": 111.5,
-  "PRIO3": 60.0,
-  "SBSP3": 28.75,
-  "WEGE3": 49.59,
-  "CURY3": 25.81,
-  "GGBR4": 25.68,
-  "AXIA3": 48.13,
-  "FLRY3": 23.21,
-  "PETR4": 41.78,
-  "TAEE11": 39.15,
-  "CPLE3": 15.57,
-  "CXSE3": 18.76,
-  "VIVT3": 34.54,
-  "KNCR11": 102.26,
-  "BTLG11": 96.95,
-  "KNRI11": 148.51,
-  "VISC11": 99.55,
-  "MCCI11": 90.45,
-  "BOVA11": 167.55,
-  "XFIX11": 12.67
+  "BPAC11": 55.21,
+  "ITUB4": 39.79,
+  "EMBJ3": 110.15,
+  "PRIO3": 57.72,
+  "SBSP3": 28.7,
+  "WEGE3": 49.1,
+  "CURY3": 25.5,
+  "GGBR4": 25.36,
+  "AXIA3": 47.88,
+  "FLRY3": 22.65,
+  "PETR4": 42.18,
+  "TAEE11": 38.89,
+  "CPLE3": 15.12,
+  "CXSE3": 18.84,
+  "VIVT3": 34.84,
+  "KNCR11": 102.44,
+  "BTLG11": 96.8,
+  "KNRI11": 150.15,
+  "VISC11": 100.0,
+  "MCCI11": 90.1,
+  "BOVA11": 166.36,
+  "XFIX11": 12.68
  },
  "suspeito_dias": {
   "BOVA11": 0,
@@ -226,26 +226,26 @@
   "XFIX11": 0
  },
  "variacao_dia": {
-  "BPAC11": -0.0189,
-  "ITUB4": 0.0039,
-  "EMBJ3": -0.0006,
-  "PRIO3": -0.0249,
-  "SBSP3": 0.001,
-  "WEGE3": 0.0131,
-  "CURY3": -0.0209,
-  "GGBR4": 0.0211,
-  "AXIA3": -0.0178,
-  "FLRY3": -0.0102,
-  "PETR4": 0.0094,
-  "TAEE11": -0.0134,
-  "CPLE3": -0.0108,
-  "CXSE3": -0.0021,
-  "VIVT3": -0.0063,
-  "KNCR11": 0.001,
-  "BTLG11": 0.0061,
-  "KNRI11": 0.0068,
+  "BPAC11": -0.0306,
+  "ITUB4": -0.025,
+  "EMBJ3": -0.0121,
+  "PRIO3": -0.038,
+  "SBSP3": -0.0017,
+  "WEGE3": -0.0099,
+  "CURY3": -0.012,
+  "GGBR4": -0.0125,
+  "AXIA3": -0.0052,
+  "FLRY3": -0.0241,
+  "PETR4": 0.0096,
+  "TAEE11": -0.0066,
+  "CPLE3": -0.0085,
+  "CXSE3": 0.0043,
+  "VIVT3": 0.0087,
+  "KNCR11": 0.0018,
+  "BTLG11": -0.0015,
+  "KNRI11": 0.011,
   "VISC11": 0.0045,
-  "MCCI11": -0.0017
+  "MCCI11": -0.0067
  },
  "grupos": {
   "valorizacao": [
@@ -277,18 +277,18 @@
  },
  "capital": 6000.0,
  "reserva": 1000.0,
- "ultima_execucao": "2026-12-04T19:23-03:00",
+ "ultima_execucao": "2026-12-07T19:22-03:00",
  "mm200": {
-  "BPAC11": 58.0805,
-  "ITUB4": 42.5201,
-  "EMBJ3": 88.2552,
-  "PRIO3": 61.9627,
-  "SBSP3": 28.9662,
-  "WEGE3": 47.7527,
-  "CURY3": 31.8964,
-  "GGBR4": 23.2203,
-  "AXIA3": 54.9708,
-  "FLRY3": 18.475
+  "BPAC11": 58.0549,
+  "ITUB4": 42.4791,
+  "EMBJ3": 88.3342,
+  "PRIO3": 61.9824,
+  "SBSP3": 28.9578,
+  "WEGE3": 47.7313,
+  "CURY3": 31.8189,
+  "GGBR4": 23.2389,
+  "AXIA3": 54.9173,
+  "FLRY3": 18.4995
  },
  "limites": {
   "obs_queda": 0.35,
@@ -305,13 +305,11 @@
   "vendas_mes_limite": 19000.0
  },
  "fechamento": {
-  "data": "2026-12-04",
+  "data": "2026-12-07",
   "coletor": {
-   "ok": 19,
+   "ok": 20,
    "total": 20,
-   "velhos": [
-    "CPLE3"
-   ],
+   "velhos": [],
    "suspeitos": [],
    "volateis": []
   },
@@ -320,19 +318,17 @@
   "aprovadas": 0,
   "vetos": [],
   "operacoes": 0,
-  "proventos": 1,
-  "alertas": [
-   "⏸️ CPLE3: sem negócio hoje (última cotação de 03/12). Não opero nele hoje."
-  ],
+  "proventos": 0,
+  "alertas": [],
   "telegram": "enviado",
   "registro": [
-   "coletor: 19 de 20 ativos com cotação de hoje · velhos: CPLE3",
+   "coletor: 20 de 20 ativos com cotação de hoje",
    "estratégia: 20 ativos checados, 0 ordens propostas",
    "porteiro: 0 aprovadas, 0 vetadas",
-   "diário: patrimônio R$ 6.053,19 · caixa R$ 1.104,27 · 0 operações · 1 proventos"
+   "diário: patrimônio R$ 6.011,23 · caixa R$ 1.104,75 · 0 operações · 0 proventos"
   ]
  },
- "semana_atual": "2026-S49",
+ "semana_atual": "2026-S50",
  "corte_dias": {
   "BPAC11": 0,
   "ITUB4": 0,
@@ -344,7 +340,7 @@
   "GGBR4": 0,
   "AXIA3": 0,
   "FLRY3": 0,
-  "PETR4": 6,
+  "PETR4": 7,
   "TAEE11": 0,
   "CPLE3": 0,
   "CXSE3": 0,
