@@ -1,10 +1,10 @@
 {
  "versao": 2,
  "inicio": "2026-11-25",
- "ultimo_pregao": "2026-12-14",
+ "ultimo_pregao": "2026-12-15",
  "regras": "V3 (backtest/ROBO_REGRAS.md)",
  "carteira": {
-  "caixa": 1114.4072993864327,
+  "caixa": 1114.8883867887632,
   "qtd": {
    "BPAC11": 4,
    "ITUB4": 6,
@@ -59,7 +59,7 @@
   "ganho_fii_mes": 0.0
  },
  "parada": {
-  "caixa": 1114.4072993864327,
+  "caixa": 1114.8883867887632,
   "qtd": {
    "BPAC11": 4,
    "ITUB4": 6,
@@ -121,7 +121,7 @@
   "BOVA11": 164.00999450683594,
   "XFIX11": 12.529999732971191
  },
- "indice_cdi": 1.0056266664051552,
+ "indice_cdi": 1.006060793425789,
  "ultima_taxa_cdi": 0.050788,
  "reforcos": {
   "BPAC11": 0,
@@ -174,32 +174,32 @@
  "operacoes": 4,
  "pico": 6236.205881965504,
  "px_refs": {
-  "BOVA11": 161.5,
-  "XFIX11": 12.380000114440918
+  "BOVA11": 160.3000030517578,
+  "XFIX11": 12.239999771118164
  },
  "precos": {
-  "BPAC11": 53.47,
-  "ITUB4": 38.34,
-  "EMBJ3": 112.2,
-  "PRIO3": 55.7,
-  "SBSP3": 27.74,
-  "WEGE3": 47.4,
-  "CURY3": 24.76,
-  "GGBR4": 23.6,
-  "AXIA3": 47.55,
-  "FLRY3": 21.63,
-  "PETR4": 39.55,
-  "TAEE11": 38.62,
-  "CPLE3": 14.94,
-  "CXSE3": 18.39,
-  "VIVT3": 35.12,
-  "KNCR11": 101.7,
-  "BTLG11": 96.48,
-  "KNRI11": 146.99,
-  "VISC11": 97.54,
-  "MCCI11": 83.9,
-  "BOVA11": 161.5,
-  "XFIX11": 12.38
+  "BPAC11": 53.17,
+  "ITUB4": 37.61,
+  "EMBJ3": 111.6,
+  "PRIO3": 54.33,
+  "SBSP3": 27.5,
+  "WEGE3": 46.54,
+  "CURY3": 25.0,
+  "GGBR4": 23.58,
+  "AXIA3": 48.15,
+  "FLRY3": 21.03,
+  "PETR4": 39.04,
+  "TAEE11": 38.34,
+  "CPLE3": 14.84,
+  "CXSE3": 18.14,
+  "VIVT3": 34.96,
+  "KNCR11": 100.19,
+  "BTLG11": 95.01,
+  "KNRI11": 146.06,
+  "VISC11": 97.14,
+  "MCCI11": 82.74,
+  "BOVA11": 160.3,
+  "XFIX11": 12.24
  },
  "suspeito_dias": {
   "BOVA11": 0,
@@ -226,26 +226,26 @@
   "XFIX11": 0
  },
  "variacao_dia": {
-  "BPAC11": -0.0246,
-  "ITUB4": -0.0119,
-  "EMBJ3": -0.0072,
-  "PRIO3": 0.0114,
-  "SBSP3": 0.0,
-  "WEGE3": -0.0017,
-  "CURY3": -0.0159,
-  "GGBR4": -0.0308,
-  "AXIA3": -0.0021,
-  "FLRY3": 0.0136,
-  "PETR4": -0.006,
-  "TAEE11": 0.007,
-  "CPLE3": 0.0067,
-  "CXSE3": -0.0097,
-  "VIVT3": 0.006,
-  "KNCR11": 0.0039,
-  "BTLG11": 0.0074,
-  "KNRI11": -0.0066,
-  "VISC11": -0.0032,
-  "MCCI11": -0.0329
+  "BPAC11": -0.0056,
+  "ITUB4": -0.019,
+  "EMBJ3": -0.0053,
+  "PRIO3": -0.0246,
+  "SBSP3": -0.0087,
+  "WEGE3": -0.0181,
+  "CURY3": 0.0097,
+  "GGBR4": -0.0008,
+  "AXIA3": 0.0126,
+  "FLRY3": -0.0277,
+  "PETR4": -0.0129,
+  "TAEE11": -0.0073,
+  "CPLE3": -0.0067,
+  "CXSE3": -0.0136,
+  "VIVT3": -0.0046,
+  "KNCR11": -0.0148,
+  "BTLG11": -0.0152,
+  "KNRI11": -0.0063,
+  "VISC11": -0.0041,
+  "MCCI11": -0.0138
  },
  "grupos": {
   "valorizacao": [
@@ -277,18 +277,18 @@
  },
  "capital": 6000.0,
  "reserva": 1000.0,
- "ultima_execucao": "2026-12-14T19:20-03:00",
+ "ultima_execucao": "2026-12-15T19:23-03:00",
  "mm200": {
-  "BPAC11": 57.8799,
-  "ITUB4": 42.2418,
-  "EMBJ3": 88.7956,
-  "PRIO3": 62.0648,
-  "SBSP3": 28.8856,
-  "WEGE3": 47.6475,
-  "CURY3": 31.4218,
-  "GGBR4": 23.3197,
-  "AXIA3": 54.565,
-  "FLRY3": 18.5986
+  "BPAC11": 57.8356,
+  "ITUB4": 42.1915,
+  "EMBJ3": 88.8818,
+  "PRIO3": 62.0748,
+  "SBSP3": 28.8678,
+  "WEGE3": 47.6333,
+  "CURY3": 31.3494,
+  "GGBR4": 23.3322,
+  "AXIA3": 54.4912,
+  "FLRY3": 18.6176
  },
  "limites": {
   "obs_queda": 0.35,
@@ -305,7 +305,7 @@
   "vendas_mes_limite": 19000.0
  },
  "fechamento": {
-  "data": "2026-12-14",
+  "data": "2026-12-15",
   "coletor": {
    "ok": 20,
    "total": 20,
@@ -325,7 +325,7 @@
    "coletor: 20 de 20 ativos com cotação de hoje",
    "estratégia: 20 ativos checados, 0 ordens propostas",
    "porteiro: 0 aprovadas, 0 vetadas",
-   "diário: patrimônio R$ 5.895,75 · caixa R$ 1.114,41 · 0 operações · 0 proventos"
+   "diário: patrimônio R$ 5.851,50 · caixa R$ 1.114,89 · 0 operações · 0 proventos"
   ]
  },
  "semana_atual": "2026-S51",
@@ -358,7 +358,7 @@
   "CXSE3": 0.2368,
   "VIVT3": 0.6553,
   "KNCR11": 0.0329,
-  "BTLG11": 0.0502,
+  "BTLG11": 0.0788,
   "KNRI11": 0.1153,
   "VISC11": -0.0054,
   "MCCI11": 0.1163
