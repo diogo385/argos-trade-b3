@@ -1,10 +1,10 @@
 {
  "versao": 2,
  "inicio": "2026-11-25",
- "ultimo_pregao": "2026-12-18",
+ "ultimo_pregao": "2026-12-21",
  "regras": "V3 (backtest/ROBO_REGRAS.md)",
  "carteira": {
-  "caixa": 1116.332895461238,
+  "caixa": 1117.2526941395429,
   "qtd": {
    "BPAC11": 4,
    "ITUB4": 6,
@@ -59,7 +59,7 @@
   "ganho_fii_mes": 0.0
  },
  "parada": {
-  "caixa": 1116.332895461238,
+  "caixa": 1117.2526941395429,
   "qtd": {
    "BPAC11": 4,
    "ITUB4": 6,
@@ -121,7 +121,7 @@
   "BOVA11": 164.00999450683594,
   "XFIX11": 12.529999732971191
  },
- "indice_cdi": 1.007364299281946,
+ "indice_cdi": 1.0077991764352177,
  "ultima_taxa_cdi": 0.050788,
  "reforcos": {
   "BPAC11": 0,
@@ -174,32 +174,32 @@
  "operacoes": 4,
  "pico": 6236.205881965504,
  "px_refs": {
-  "BOVA11": 162.3000030517578,
-  "XFIX11": 12.25
+  "BOVA11": 165.0,
+  "XFIX11": 12.529999732971191
  },
  "precos": {
-  "BPAC11": 54.15,
-  "ITUB4": 38.39,
+  "BPAC11": 55.2,
+  "ITUB4": 39.17,
   "EMBJ3": 111.65,
-  "PRIO3": 55.35,
-  "SBSP3": 27.67,
-  "WEGE3": 47.31,
-  "CURY3": 26.52,
-  "GGBR4": 24.31,
-  "AXIA3": 48.42,
-  "FLRY3": 21.83,
-  "PETR4": 40.69,
-  "TAEE11": 38.35,
-  "CPLE3": 14.88,
-  "CXSE3": 18.65,
-  "VIVT3": 35.3,
-  "KNCR11": 101.65,
-  "BTLG11": 94.5,
-  "KNRI11": 146.1,
-  "VISC11": 98.65,
-  "MCCI11": 82.63,
-  "BOVA11": 162.3,
-  "XFIX11": 12.25
+  "PRIO3": 55.85,
+  "SBSP3": 27.92,
+  "WEGE3": 47.64,
+  "CURY3": 26.95,
+  "GGBR4": 24.49,
+  "AXIA3": 49.97,
+  "FLRY3": 22.3,
+  "PETR4": 41.57,
+  "TAEE11": 39.02,
+  "CPLE3": 15.19,
+  "CXSE3": 18.8,
+  "VIVT3": 35.88,
+  "KNCR11": 102.3,
+  "BTLG11": 96.6,
+  "KNRI11": 154.4,
+  "VISC11": 101.48,
+  "MCCI11": 88.78,
+  "BOVA11": 165.0,
+  "XFIX11": 12.53
  },
  "suspeito_dias": {
   "BOVA11": 0,
@@ -226,26 +226,26 @@
   "XFIX11": 0
  },
  "variacao_dia": {
-  "BPAC11": -0.0028,
-  "ITUB4": 0.0021,
-  "EMBJ3": 0.0065,
-  "PRIO3": -0.0142,
-  "SBSP3": -0.0047,
-  "WEGE3": 0.0066,
-  "CURY3": -0.017,
-  "GGBR4": 0.0121,
-  "AXIA3": -0.0118,
-  "FLRY3": 0.0106,
-  "PETR4": 0.015,
-  "TAEE11": -0.0159,
-  "CPLE3": -0.0047,
-  "CXSE3": -0.0032,
-  "VIVT3": 0.0011,
-  "KNCR11": 0.0161,
-  "BTLG11": 0.0024,
-  "KNRI11": 0.0041,
-  "VISC11": 0.0143,
-  "MCCI11": 0.0171
+  "BPAC11": 0.0194,
+  "ITUB4": 0.0203,
+  "EMBJ3": 0.0,
+  "PRIO3": 0.009,
+  "SBSP3": 0.009,
+  "WEGE3": 0.007,
+  "CURY3": 0.0162,
+  "GGBR4": 0.0074,
+  "AXIA3": 0.032,
+  "FLRY3": 0.0215,
+  "PETR4": 0.0216,
+  "TAEE11": 0.0175,
+  "CPLE3": 0.0208,
+  "CXSE3": 0.008,
+  "VIVT3": 0.0164,
+  "KNCR11": 0.0064,
+  "BTLG11": 0.0222,
+  "KNRI11": 0.0568,
+  "VISC11": 0.0287,
+  "MCCI11": 0.0744
  },
  "grupos": {
   "valorizacao": [
@@ -277,18 +277,18 @@
  },
  "capital": 6000.0,
  "reserva": 1000.0,
- "ultima_execucao": "2026-12-18T19:24-03:00",
+ "ultima_execucao": "2026-12-21T19:22-03:00",
  "mm200": {
-  "BPAC11": 57.7485,
-  "ITUB4": 42.0794,
-  "EMBJ3": 89.1691,
-  "PRIO3": 62.0703,
-  "SBSP3": 28.8299,
-  "WEGE3": 47.6093,
-  "CURY3": 31.1786,
-  "GGBR4": 23.3839,
-  "AXIA3": 54.3035,
-  "FLRY3": 18.6909
+  "BPAC11": 57.7251,
+  "ITUB4": 42.0502,
+  "EMBJ3": 89.2651,
+  "PRIO3": 62.072,
+  "SBSP3": 28.8184,
+  "WEGE3": 47.6107,
+  "CURY3": 31.1288,
+  "GGBR4": 23.4071,
+  "AXIA3": 54.2466,
+  "FLRY3": 18.7194
  },
  "limites": {
   "obs_queda": 0.35,
@@ -305,7 +305,7 @@
   "vendas_mes_limite": 19000.0
  },
  "fechamento": {
-  "data": "2026-12-18",
+  "data": "2026-12-21",
   "coletor": {
    "ok": 20,
    "total": 20,
@@ -313,23 +313,22 @@
    "suspeitos": [],
    "volateis": []
   },
-  "cdi_ok": false,
+  "cdi_ok": true,
   "propostas": 0,
   "aprovadas": 0,
   "vetos": [],
   "operacoes": 0,
-  "proventos": 0,
+  "proventos": 1,
   "alertas": [],
   "telegram": "enviado",
   "registro": [
    "coletor: 20 de 20 ativos com cotação de hoje",
-   "coletor: Banco Central fora do ar, CDI do dia estimado pela última taxa",
    "estratégia: 20 ativos checados, 0 ordens propostas",
    "porteiro: 0 aprovadas, 0 vetadas",
-   "diário: patrimônio R$ 5.924,64 · caixa R$ 1.116,33 · 0 operações · 0 proventos"
+   "diário: patrimônio R$ 6.026,93 · caixa R$ 1.117,25 · 0 operações · 1 proventos"
   ]
  },
- "semana_atual": "2026-S51",
+ "semana_atual": "2026-S52",
  "corte_dias": {
   "BPAC11": 0,
   "ITUB4": 0,
