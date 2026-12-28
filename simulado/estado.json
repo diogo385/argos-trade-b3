@@ -1,10 +1,10 @@
 {
  "versao": 2,
  "inicio": "2026-11-25",
- "ultimo_pregao": "2026-12-23",
+ "ultimo_pregao": "2026-12-28",
  "regras": "V3 (backtest/ROBO_REGRAS.md)",
  "carteira": {
-  "caixa": 1125.791503117879,
+  "caixa": 1126.7637538291704,
   "qtd": {
    "BPAC11": 4,
    "ITUB4": 6,
@@ -59,7 +59,7 @@
   "ganho_fii_mes": 0.0
  },
  "parada": {
-  "caixa": 1125.791503117879,
+  "caixa": 1126.7637538291704,
   "qtd": {
    "BPAC11": 4,
    "ITUB4": 6,
@@ -121,7 +121,7 @@
   "BOVA11": 164.00999450683594,
   "XFIX11": 12.529999732971191
  },
- "indice_cdi": 1.0086694940295977,
+ "indice_cdi": 1.0095405963876385,
  "ultima_taxa_cdi": 0.050788,
  "reforcos": {
   "BPAC11": 0,
@@ -174,32 +174,32 @@
  "operacoes": 4,
  "pico": 6236.205881965504,
  "px_refs": {
-  "BOVA11": 164.69000244140625,
-  "XFIX11": 12.8100004196167
+  "BOVA11": 164.5800018310547,
+  "XFIX11": 12.770000457763672
  },
  "precos": {
-  "BPAC11": 54.89,
-  "ITUB4": 39.23,
-  "EMBJ3": 115.47,
-  "PRIO3": 56.53,
-  "SBSP3": 27.57,
-  "WEGE3": 47.09,
-  "CURY3": 26.75,
-  "GGBR4": 24.74,
-  "AXIA3": 49.85,
-  "FLRY3": 21.87,
-  "PETR4": 41.04,
-  "TAEE11": 38.96,
-  "CPLE3": 15.2,
-  "CXSE3": 18.82,
-  "VIVT3": 36.1,
-  "KNCR11": 104.1,
-  "BTLG11": 98.0,
-  "KNRI11": 157.96,
-  "VISC11": 104.59,
-  "MCCI11": 89.64,
-  "BOVA11": 164.69,
-  "XFIX11": 12.81
+  "BPAC11": 54.56,
+  "ITUB4": 39.34,
+  "EMBJ3": 113.95,
+  "PRIO3": 58.63,
+  "SBSP3": 27.51,
+  "WEGE3": 47.14,
+  "CURY3": 26.66,
+  "GGBR4": 24.93,
+  "AXIA3": 49.12,
+  "FLRY3": 21.63,
+  "PETR4": 41.63,
+  "TAEE11": 38.54,
+  "CPLE3": 15.02,
+  "CXSE3": 18.97,
+  "VIVT3": 35.93,
+  "KNCR11": 103.77,
+  "BTLG11": 97.64,
+  "KNRI11": 154.86,
+  "VISC11": 104.05,
+  "MCCI11": 90.4,
+  "BOVA11": 164.58,
+  "XFIX11": 12.77
  },
  "suspeito_dias": {
   "BOVA11": 0,
@@ -226,26 +226,26 @@
   "XFIX11": 0
  },
  "variacao_dia": {
-  "BPAC11": 0.0118,
-  "ITUB4": 0.0095,
-  "EMBJ3": 0.0342,
-  "PRIO3": -0.0039,
-  "SBSP3": 0.0062,
-  "WEGE3": 0.0034,
-  "CURY3": 0.0113,
+  "BPAC11": -0.006,
+  "ITUB4": 0.0028,
+  "EMBJ3": -0.0132,
+  "PRIO3": 0.0371,
+  "SBSP3": -0.0022,
+  "WEGE3": 0.0011,
+  "CURY3": -0.0034,
   "GGBR4": 0.0077,
-  "AXIA3": 0.0153,
-  "FLRY3": -0.005,
-  "PETR4": 0.0059,
-  "TAEE11": 0.0023,
-  "CPLE3": 0.0093,
-  "CXSE3": 0.0107,
-  "VIVT3": 0.0059,
-  "KNCR11": 0.0107,
-  "BTLG11": 0.0155,
-  "KNRI11": 0.0178,
-  "VISC11": 0.0205,
-  "MCCI11": 0.0196
+  "AXIA3": -0.0146,
+  "FLRY3": -0.011,
+  "PETR4": 0.0144,
+  "TAEE11": -0.0108,
+  "CPLE3": -0.0118,
+  "CXSE3": 0.008,
+  "VIVT3": -0.0047,
+  "KNCR11": -0.0032,
+  "BTLG11": -0.0037,
+  "KNRI11": -0.0196,
+  "VISC11": -0.0052,
+  "MCCI11": 0.0085
  },
  "grupos": {
   "valorizacao": [
@@ -277,18 +277,18 @@
  },
  "capital": 6000.0,
  "reserva": 1000.0,
- "ultima_execucao": "2026-12-23T19:18-03:00",
+ "ultima_execucao": "2026-12-28T19:19-03:00",
  "mm200": {
-  "BPAC11": 57.705,
-  "ITUB4": 42.0085,
-  "EMBJ3": 89.5642,
-  "PRIO3": 62.0566,
-  "SBSP3": 28.8028,
-  "WEGE3": 47.6142,
-  "CURY3": 31.0384,
-  "GGBR4": 23.4625,
-  "AXIA3": 54.1501,
-  "FLRY3": 18.7784
+  "BPAC11": 57.6943,
+  "ITUB4": 41.9894,
+  "EMBJ3": 89.7222,
+  "PRIO3": 62.0513,
+  "SBSP3": 28.7946,
+  "WEGE3": 47.617,
+  "CURY3": 30.9937,
+  "GGBR4": 23.4933,
+  "AXIA3": 54.0977,
+  "FLRY3": 18.807
  },
  "limites": {
   "obs_queda": 0.35,
@@ -305,7 +305,7 @@
   "vendas_mes_limite": 19000.0
  },
  "fechamento": {
-  "data": "2026-12-23",
+  "data": "2026-12-28",
   "coletor": {
    "ok": 20,
    "total": 20,
@@ -325,10 +325,10 @@
    "coletor: 20 de 20 ativos com cotação de hoje",
    "estratégia: 20 ativos checados, 0 ordens propostas",
    "porteiro: 0 aprovadas, 0 vetadas",
-   "diário: patrimônio R$ 6.060,46 · caixa R$ 1.125,79 · 0 operações · 0 proventos"
+   "diário: patrimônio R$ 6.051,00 · caixa R$ 1.126,76 · 0 operações · 0 proventos"
   ]
  },
- "semana_atual": "2026-S52",
+ "semana_atual": "2026-S53",
  "corte_dias": {
   "BPAC11": 0,
   "ITUB4": 0,
@@ -376,5 +376,5 @@
   "FLRY3": 0
  },
  "sobra_aplicada": true,
- "relatorio_semana": "2026-S51"
+ "relatorio_semana": "2026-S52"
 }
